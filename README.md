@@ -1,12 +1,10 @@
-# Aya Quarine  
+
+# Hi, I'm Aya Quarine
 ### AI & Data Engineering  
 
-📍 Limoges, France
-🔗 LinkedIn: https://www.linkedin.com/in/aya-quarine-b6b5532a5/
+📍 Limoges, France |
+🔗 LinkedIn: https://www.linkedin.com/in/aya-quarine-b6b5532a5/  |
 📧 quarineaya77@gmail.com  
-
----
-# Hi, I'm Aya Quarine
 
 **Final-year engineering student interested in applied AI and data engineering.**
 
