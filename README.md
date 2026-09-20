@@ -1,80 +1,54 @@
 # Aya Quarine  
 ### AI & Data Engineering  
 
-📍 Casablanca, Morocco  
+📍 Limoges, France
 🔗 LinkedIn: https://www.linkedin.com/in/aya-quarine-b6b5532a5/
-📧 quarineaya1@gmail.com  
+📧 quarineaya77@gmail.com  
 
 ---
+# Hi, I'm Aya Quarine
 
-## About
+**Final-year engineering student interested in applied AI and data engineering.**
 
-AI & Data Engineering student with a strong foundation in software architecture and backend systems.  
+Currently studying at EMSI and spending an exchange semester at **3iL Ingénieurs in Limoges, France**.
 
-I design machine learning solutions and integrate them into structured, scalable systems.  
-My work combines data processing, graph modeling, and backend engineering to build usable, production-oriented tools.
+I am looking for a **6-month final-year internship starting in February or March 2027**, with mobility throughout France.
 
-Primary interests:
-- Machine Learning systems
-- Graph-based optimization
-- Data pipelines & ETL
-- Backend architecture for AI applications
+## About my work
 
----
+My academic projects and internship experience focus on:
 
-## Technical Stack
+* Extracting and structuring information from PDF documents.
+* Building retrieval-augmented generation (RAG) applications.
+* Preparing data and designing ETL pipelines.
+* Using graphs to model logistics networks.
+* Developing backend services and integrating APIs.
 
-**Languages**  
-Python, Java, JavaScript  
+During my internship at **AI Crafters**, I compared PDF extraction tools, prepared annotated JSON references and analysed extraction errors for a financial document processing project.
 
-**AI / Machine Learning**  
-Scikit-Learn, HuggingFace, Feature Engineering, Model Evaluation  
+## Technologies used in my projects
 
-**Data Engineering**  
-Pandas, NumPy, SQL, MySQL, MongoDB, Neo4j (Graph Data Science), ETL Pipelines  
+* **Programming & data:** Python, SQL, Pandas, NumPy
+* **Document extraction:** PyMuPDF, pdfplumber, PDFMiner
+* **AI & retrieval:** Ollama, LangGraph, FAISS
+* **Graphs & databases:** Neo4j, NetworkX, MySQL
+* **Backend & tools:** FastAPI, REST APIs, Git
 
-**Backend & Architecture**  
-Spring Boot, Node.js, MVC Architecture, REST APIs  
+## Academic projects
 
-**DevOps & Environment**  
-Git, Docker, CI/CD, Linux, Microsoft Azure  
+**Scientific document RAG**
+A project exploring question answering over scientific documents, with vector retrieval, graph-based retrieval and source references.
 
----
-
-## Selected Work
-
-### Logistics Digital Twin – Graph Optimization
-- Modeled a large-scale transport network (~88k nodes)
-- Implemented shortest-path algorithms using Neo4j GDS (Dijkstra)
-- Built Python-based ETL pipelines for structured data ingestion
-- Designed real-time route optimization logic
-
-### Full-Stack E-Commerce Platform
-- Backend with Spring Boot
-- Frontend with React
-- Structured product & transaction management (1000+ items)
-- Authentication and layered architecture
-
-### Anomaly Management System
-- Designed N-Tier application architecture
-- Implemented Role-Based Access Control (RBAC)
-- SQL Server persistence with Entity Framework Core
-
----
+**Logistics digital twin**
+A project involving transport network modelling, data preparation and route optimisation with Python and graph tools.
 
 ## Certifications
 
-- Oracle Cloud Infrastructure Data Science Professional  
-- Oracle Generative AI Professional  
-- Oracle AI Foundations  
+* Oracle Cloud Infrastructure 2025 Certified Data Science Professional — February 2026
+* Oracle Cloud Infrastructure 2025 Certified Generative AI Professional — January 2026
+* Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — October 2025
 
----
+## Contact
 
-## Current Focus
-
-Deepening expertise in:
-- Scalable ML system design  
-- Data-intensive backend architectures  
-- Applied AI in logistics and business systems  
-
-Open to AI Engineering and Data Engineering opportunities.
+* [LinkedIn](https://www.linkedin.com/in/aya-quarine-b6b5532a5/)
+* [quarineaya77@gmail.com](mailto:quarineaya77@gmail.com)
